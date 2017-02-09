@@ -15,13 +15,13 @@
 * ###lib: 
 
     Contains RPC service library and XHAL compiled libraries. Please do not delete RPC service library, the project doesn't keep all required source code for it.
-*###python
+* ###python
 
     Contains various python scripts and routines for communication with CTP7. Documentation on them TBU.
-*###src
+* ###src
 
     Contains source files for XHAL libraries. Files distributed according to used namespaces.
-*###test
+* ###test
 
     Contains unit tests and foresees integration tests. All new developments should receive corresponding testing.
 
