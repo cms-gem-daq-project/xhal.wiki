@@ -38,7 +38,7 @@ This will update all the libraries and testing executables. Now you can plug-in 
 
 If you feel like briefly discover the system and perform a connectivity check, you can run python CLI:
 
-`python ./python/reg_interface/reg_interface.py`
+`python ./python/reg_interface/reg_interface.py -n <board_hostname e.g. eagle45>`
 
 A command prompt will appear, allowing you to perform single or multi register write/read operations. Examples:
 
