@@ -64,3 +64,4 @@ CLI support tab completion.
 * Copy the ipbus executive to the CTP7: `scp $XHAL_ROOT/xcompile/ipbus/ipbus texas@eagleXX:~/apps/misc/`. XX is 33 for p5, 34 for 904
 * login to CTP7 and run the ipbus: `nohup ~/apps/misc/ipbus &`
 * now you can access the CTP7 register space using the following URI for uHAL connection: `ipbustcp-2.0://eagle33:60002`
+* Current address table to use with uHAL: https://github.com/evka85/GEM_AMC/releases/download/v1.7.0/uhal_gem_amc_ctp7.xml
