@@ -53,7 +53,7 @@ CLI support tab completion.
  
 ## Using SCA/JTAG interface (TEMP version to use @P5)
 ###NB: Currently CTP7 FW only supports communication with one OH over GBT link N1 
-* Power up OH
+* Power up OH (currently SC30 top is connected)
 * login to CTP7 and execute `cd ~/apps/reg_interface/`
 * reset SCA module: `python sca.py r`, try to read the OH fpga id: `python sca.py fpga-id`. If SCA module is not in ready state, try to reset it again. If this doesn't help, powercycle the OH. After you read successfully the fpga-id, go to next step. 
 * load the FW to the optohybrid: `python sca.py program-fpga mcs ~/test_fw/oh_v2b_gbt_protocol_use_dclk_fixed_reg_access.mcs`
