@@ -49,6 +49,7 @@ A command prompt will appear, allowing you to perform single or multi register w
 `readKW pattern` will return read of all the registers containing "pattern" is their names. 
 
 CLI support tab completion.
+***
  
 ## Using SCA/JTAG interface (TEMP version to use @P5)
 ###NB: Currently CTP7 FW only supports communication with one OH over GBT link N1 
@@ -57,3 +58,9 @@ CLI support tab completion.
 * reset SCA module: `python sca.py r`, try to read the OH fpga id: `python sca.py fpga-id`. If SCA module is not in ready state, try to reset it again. If this doesn't help, powercycle the OH. After you read successfully the fpga-id, go to next step. 
 * load the FW to the optohybrid: `python sca.py program-fpga mcs ~/test_fw/oh_v2b_gbt_protocol_use_dclk_fixed_reg_access.mcs`
 * try to read the OH FW date: launch reg_interface script by running `python reg_interface.py` and execute `fw` command in the command prompt
+***
+
+## Using IPBus communication
+* Copy the ipbus executive to the CTP7: `scp $XHAL_ROOT/xcompile/ipbus/ipbus texas@eagleXX:~/apps/misc/`. XX is 33 for p5, 34 for 904
+* login to CTP7 and run the ipbus: `nohup ~/apps/misc/ipbus &`
+* now you can access the CTP7 register space using the following URI for uHAL connection: `ipbustcp-2.0://eagle33:60002`
