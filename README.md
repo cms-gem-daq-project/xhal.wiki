@@ -24,7 +24,10 @@
 * ###test
 
     Contains unit tests and foresees integration tests. All new developments should receive corresponding testing.
+* ###xcompile
 
+    Contains apps to run at CTP7. Currently most important one is ipbus. Compiling requires getting a stage directory from CTP7 and pointing PETA_STAGE env var to that directory. The stage tarball matching the installed CTP7 linux image may now always be found at /mnt/image-persist/linux_stage.tbz2
+Compilation requires installed (and sourced) Xilinx SDK
 ***
 
 ## Quick start guide
