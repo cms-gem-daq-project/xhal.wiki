@@ -40,7 +40,9 @@ This will update all the libraries and testing executables. Now you can plug-in 
 
 If you feel like briefly discover the system and perform a connectivity check, you can run python CLI:
 
-`python ./python/reg_interface/reg_interface.py -n <board_hostname e.g. eagle45>`
+`python ./python/reg_interface/reg_interface.py`
+In the appeared command prompt type:
+`connect eagleXX` where eagleXX is the name of the board you want to use (eagle33 @P5, eagle34 @904 Integration Stand, eagle26 @QC8) 
 
 A command prompt will appear, allowing you to perform single or multi register write/read operations. Examples:
 
