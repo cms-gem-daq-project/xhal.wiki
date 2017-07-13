@@ -39,7 +39,8 @@ In order to compile run following command:
 This will update all the libraries and testing executables. Now you can plug-in the shared library libxhal.so. The documentation for its API can be found under the /doc section 
 
 If you feel like briefly discover the system and perform a connectivity check, you can run python CLI:
-
+NB: make sure you have downloaded all the needed libraries from release (works if you have SLC6.5 machine - CERN default)
+`source setup.sh`
 `python ./python/reg_interface/reg_interface.py`
 In the appeared command prompt type:
 `connect eagleXX` where eagleXX is the name of the board you want to use (eagle33 @P5, eagle34 @904 Integration Stand, eagle26 @QC8) 
@@ -48,9 +49,29 @@ A command prompt will appear, allowing you to perform single or multi register w
 
 `read reg_name` will return the register value.
 
-`readKW pattern` will return read of all the registers containing "pattern" is their names. 
+`write reg_name value` will write the value to the register.
 
-CLI support tab completion.
+CLI support tab completion for these operations.
+
+`kw pattern` will return read of all the registers containing "pattern" is their names. 
+
+`outputnode reg_name` will output node's address, mask, permissions and eventual comments describing what it controls and which values can take
+
+`broadcastOH mask action reg_name opt_value` will broadcast read or write reg_name command to all optohybrids specified in the mask. reg_name should start from the part after OHX in full register name. 
+
+Example: `broadcastOH 0-3,5 read STATUS.FW.DATE`
+
+expected output:
+`0x65030000 r    GEM_AMC.OH.OH0.STATUS.FW.DATE                           0x20170505
+
+0x65070000 r    GEM_AMC.OH.OH1.STATUS.FW.DATE                           Bus Error
+
+0x650b0000 r    GEM_AMC.OH.OH2.STATUS.FW.DATE                           Bus Error
+
+0x650f0000 r    GEM_AMC.OH.OH3.STATUS.FW.DATE                           Bus Error
+
+0x65170000 r    GEM_AMC.OH.OH5.STATUS.FW.DATE                           Bus Error'
+
 ***
  
 ## Using SCA/JTAG interface (TEMP version to use @P5)
