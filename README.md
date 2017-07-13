@@ -73,7 +73,7 @@ expected output should look like this (in this system only link 0 has OH connect
 
 0x650f0000 r    GEM_AMC.OH.OH3.STATUS.FW.DATE                           Bus Error
 
-0x65170000 r    GEM_AMC.OH.OH5.STATUS.FW.DATE                           Bus Error'
+0x65170000 r    GEM_AMC.OH.OH5.STATUS.FW.DATE                           Bus Error`
 
 ***
  
