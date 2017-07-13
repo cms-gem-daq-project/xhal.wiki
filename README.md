@@ -65,11 +65,11 @@ Example: `broadcastOH 0-3,5 read STATUS.FW.DATE`
 
 expected output should look like this (in this system only link 0 has OH connected):
 
-    `0x65030000 r    GEM_AMC.OH.OH0.STATUS.FW.DATE                           0x20170505`
-    `0x65070000 r    GEM_AMC.OH.OH1.STATUS.FW.DATE                           Bus Error`
-    `0x650b0000 r    GEM_AMC.OH.OH2.STATUS.FW.DATE                           Bus Error`
-    `0x650f0000 r    GEM_AMC.OH.OH3.STATUS.FW.DATE                           Bus Error`
-    `0x65170000 r    GEM_AMC.OH.OH5.STATUS.FW.DATE                           Bus Error`
+    `0x65030000 r    GEM_AMC.OH.OH0.STATUS.FW.DATE                           0x20170505
+     0x65070000 r    GEM_AMC.OH.OH1.STATUS.FW.DATE                           Bus Error
+     0x650b0000 r    GEM_AMC.OH.OH2.STATUS.FW.DATE                           Bus Error
+     0x650f0000 r    GEM_AMC.OH.OH3.STATUS.FW.DATE                           Bus Error
+     0x65170000 r    GEM_AMC.OH.OH5.STATUS.FW.DATE                           Bus Error`
 
 ***
  
