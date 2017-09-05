@@ -1,4 +1,4 @@
-#Intro
+# Intro
 * All the files required to run the python scripts at CTP7 are located under python/ctp7/
 * They has to be placed at CTP7 with anticipated location: ~/apps/calibration_scripts
 * NB: please clean up any taken data at CTP7 after you done
