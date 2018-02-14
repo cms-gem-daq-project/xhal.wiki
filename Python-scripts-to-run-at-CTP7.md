@@ -10,7 +10,9 @@
 usage:
 `reg`
 
-This script provides a CLI for read/write registers and few useful expert tools. It uses xml address table or a pickle snapshot of parsed xml. There's no lxml python module at the CTP7, so the pickle file has to be created at the host and copied to the CTP7. Pickle files are perfectly cross-platform. The current version of scripts uses GEM_PATH env variable instead of hardcoded path to the library and xml/pickle files as it was before. It is pointing to the write-protected area by default. So if you need to play with different versions of lib and/or xml/pickle files you need to make a test area and point the GEM_PATH there.
+This script provides a CLI for read/write registers and few useful expert tools. It uses xml address table or a pickle snapshot of parsed xml. There's no lxml python module at the CTP7, so the pickle file has to be created at the host and copied to the CTP7. Pickle files are perfectly cross-platform. In order to generate new pickle file simply remove the old one created by the scripts under `$XHAL_ROOT/etc/` and run the `$XHAL_ROOT/python/reg_interface/reg_interface.py` again.
+
+The current version of scripts uses GEM_PATH env variable instead of hardcoded path to the library and xml/pickle files as it was before. It is pointing to the write-protected area by default. So if you need to play with different versions of lib and/or xml/pickle files you need to make a test area and point the GEM_PATH there.
 
 
 # DAC calibration routine (dacScan.py)
