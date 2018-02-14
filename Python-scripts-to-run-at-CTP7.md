@@ -1,9 +1,17 @@
 # Intro
 * All the files required to run the python scripts at CTP7 are located under python/ctp7/
+* The python/reg_interface/ scripts are now also CTP7-compatible
 * They has to be placed at CTP7 with anticipated location: ~/apps/calibration_scripts
 * NB: please clean up any taken data at CTP7 after you done
 
 ***
+
+# Reg Interface utility (reg_interface.py)
+usage:
+`reg`
+
+This script provides a CLI for read/write registers and few useful expert tools. It uses xml address table or a pickle snapshot of parsed xml. There's no lxml python module at the CTP7, so the pickle file has to be created at the host and copied to the CTP7. Pickle files are perfectly cross-platform. The current version of scripts uses GEM_PATH env variable instead of hardcoded path to the library and xml/pickle files as it was before. It is pointing to the write-protected area by default. So if you need to play with different versions of lib and/or xml/pickle files you need to make a test area and point the GEM_PATH there.
+
 
 # DAC calibration routine (dacScan.py)
 usage:
