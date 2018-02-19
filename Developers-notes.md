@@ -1,3 +1,7 @@
+# XML parsing and pickling
+
+the parser code looks for the pickle file. If the pickle file is found, parser uses it and doesn't reparse xml. If the pickle file is not found, parser will reparse an xml. The pickle file name is always gem_amc_top.pickle - following the name of initial xml. So each time when you did change to the address table, you must delete a pickle file, otherwise an old pickle file will be taken and used.
+
 # Project structure:
 * ### doc: 
 
