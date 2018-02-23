@@ -1,6 +1,6 @@
 # reg_interface documentation
 
-reg_interface.py is a python script providing expert level communication with the CTP7 board. It can run on the host PC as well as on the CTP7 card.
+`reg_interface.py` is a python script providing expert level communication with the CTP7 board. It can run on the host PC as well as on the CTP7 card.
 Dependendcies:
 * rw_reg.py
 * librpc_man.so for operations from the host PC
@@ -9,8 +9,7 @@ Dependendcies:
 
 Running: `python $XHAL_ROOT/python/reg_interface/reg_interface.py`
 
-### N.B.: 
-`reg_interface` uses an address table to access the hardware registers. The address table is supplied in `xml` file(s). After the first launch of the program the `xml` file will be parsed and a `pickle` file will be created from it to speed up subsequent operations. One has to set an appropriate address table file and **always** make sure that the `pickle`d file also corresponds to the desired `xml` file. In case the `pickle`d file does not correspond to the desired address table or you're not sure, please remove `pickle`d file and it will be automatically recreated from the linked `xml`.
+### N.B.: `reg_interface` uses an address table to access the hardware registers. The address table is supplied in `xml` file(s). After the first launch of the program the `xml` file will be parsed and a `pickle` file will be created from it to speed up subsequent operations. One has to set an appropriate address table file and **always** make sure that the `pickle`d file also corresponds to the desired `xml` file. In case the `pickle`d file does not correspond to the desired address table or you're not sure, please remove `pickle`d file and it will be automatically recreated from the linked `xml`.
 
 ## env variables
 * $GEM_PATH
