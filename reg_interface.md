@@ -9,7 +9,7 @@ Dependendcies:
 
 Running: `python $XHAL_ROOT/python/reg_interface/reg_interface.py`
 
-### N.B.: `reg_interface` uses an address table to access the hardware registers. The address table is supplied in `xml` file(s). After the first launch of the program the `xml` file will be parsed and a `pickle` file will be created from it to speed up subsequent operations. One has to set an appropriate address table file and **always** make sure that the `pickle`d file also corresponds to the desired `xml` file. In case the `pickle`d file does not correspond to the desired address table or you're not sure, please remove `pickle`d file and it will be automatically recreated from the linked `xml`.
+**N.B.:** _`reg_interface` uses an address table to access the hardware registers. The address table is supplied in `xml` file(s). After the first launch of the program the `xml` file will be parsed and a `pickle` file will be created from it to speed up subsequent operations. One has to set an appropriate address table file and **always** make sure that the `pickle`d file also corresponds to the desired `xml` file. In case the `pickle`d file does not correspond to the desired address table or you're not sure, please remove `pickle`d file and it will be automatically recreated from the linked `xml`._
 
 ## env variables
 * $GEM_PATH
