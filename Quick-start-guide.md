@@ -10,7 +10,7 @@ git checkout tags/<tag_name>
 ```
 * Run the special script to retrieve binaries:
 ```
-python .github/get_binaries -t <tag_name> -l .github/uploads.cfg
+python .github/get_binaries.py -t <tag_name> -l .github/uploads.cfg
 ```
 # Python CLI
 If you feel like briefly discover the system and perform a connectivity check, you can run python CLI:
