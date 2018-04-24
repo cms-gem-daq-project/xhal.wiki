@@ -20,6 +20,10 @@ make -f Makefile_ctp7
 * Prepare release notes (template can be found under .github/RELEASE_NOTES_TEMPLATE.md
 * tag and release with the command like (note the username which should always be cms-gem-daq-project to have release placed in the correct repository):
 ```
+Create a [github token](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/) and set it:
+```
+export GITHUB_TOKEN=... 
+```
 python .github/tag_release.py -u cms-gem-daq-project -r xhal -t 2.1.0 -d $PWD/RELEASE_NOTES_TEMPLATE.md -l $PWD/.github/uploads.cfg -p -v
 ```
 Detailed information on the tag_release script can be found by running `.github/tag_release.py -h` or in its source code 
