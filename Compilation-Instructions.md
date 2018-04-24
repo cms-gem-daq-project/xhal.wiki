@@ -17,5 +17,5 @@ make rpc
 To compile CTP7 RPC libraries first compile `$BUILD_HOME/ctp7_modules` then execute:
 
 ```
-make clean -f Makefile_ctp7
+make clean -f Makefile_ctp7 && make -f Makefile_ctp7
 ```
