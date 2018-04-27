@@ -10,6 +10,8 @@ git checkout tags/<tag_name>
 ```
 * Run the special script to retrieve binaries:
 ```
+cd xhal
+source setup.sh
 python .github/get_binaries.py -t <tag_name> -l .github/uploads.cfg
 ```
 # Python CLI
