@@ -1,3 +1,10 @@
+# System requirements
+* You should have `xdaq` package installed on your system and its libraries location should be added to your system `LD_LIBRARY_PATH`
+* You should have `xerces-c` installed
+* You should have `protobuf-lite`, `protobuf` and `protobuf-devel` packages installed (might be an overspec here)
+* You should have `wiscrpcsvc` library installed. An RPMs for SLC6 and CC7 are available at 904 NAS:
+`/data/bigdisk/users/sturdy/software/rpcsvc_client_dev/rpm`
+
 # Getting the code
 * Clone the code with the command:
 ```
@@ -53,4 +60,3 @@ expected output should look like this (in this system only link 0 has OH connect
 ## Using SCA/JTAG interface
 * Power up OH 
 * reset SCA module: `python ./python/reg_interface/sca.py <card_name> <mask> r`, where <card_name> is DN of the ctp7 (e.g. `eagle26`), <mask> is a bit-mask for links. I.e. to reset the OH at link 1 you need a mask of 0b10. To reset links 0-3 you need 0xF mask. After link reset powercycle corresponding OH.
-
