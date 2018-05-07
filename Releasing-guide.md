@@ -24,6 +24,8 @@ Create a [github token](https://help.github.com/articles/creating-a-personal-acc
 ```
 export GITHUB_TOKEN=... 
 ```
-python .github/tag_release.py -u cms-gem-daq-project -r xhal -t 2.1.0 -d $PWD/RELEASE_NOTES_TEMPLATE.md -l $PWD/.github/uploads.cfg -p -v
+python .github/tag_release.py -u cms-gem-daq-project -r xhal -t <tag name> -d $PWD/RELEASE_NOTES_TEMPLATE.md -l $PWD/.github/uploads.cfg -p -v
 ```
+Tag name should be in a format of X.Y.Z following the semantic versioning convention: https://semver.org
+
 Detailed information on the tag_release script can be found by running `.github/tag_release.py -h` or in its source code 
